@@ -1,0 +1,61 @@
+{
+  "input": {
+    "file_name": "out/DepthMap_Test.dat",
+    "invert_depth": true,
+    "z_scale": 1.0
+  },
+  "output": {
+    "file_name": "out/mesh.stl",
+    "format": "stl",
+    "image_file": "out/wireframe.bmp",
+    "image_width": 1000,
+    "image_height": 750,
+    "image_mode": "wireframe"
+  },
+  "reflection_model": {
+    "type": "torrance-sparrow",
+    "albedo": [
+      0.62,
+      0.72,
+      0.86
+    ],
+    "ambient": 0.16,
+    "diffuse": 0.62,
+    "specular": 1.5,
+    "shininess": 64.0,
+    "f0": 0.06,
+    "roughness": 0.18
+  },
+  "light": {
+    "direction": [
+      -0.42,
+      -0.55,
+      -0.72
+    ],
+    "color": [
+      1.0,
+      0.98,
+      0.94
+    ],
+    "intensity": 1.15
+  },
+  "camera": {
+    "direction": [
+      0.45,
+      0.55,
+      1.0
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "fov_y": 38.0,
+    "margin": 0.95
+  },
+  "background": [
+    0.93,
+    0.94,
+    0.96
+  ]
+}
